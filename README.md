@@ -266,7 +266,8 @@ The team collaborated on:
 
 - Nancy Mohammad
 
-*Additional team members should be credited here with their full names.*
+- Sarah Yassine
+- Mariana Al Rifaii
 
 ---
 
